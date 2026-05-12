@@ -1,0 +1,117 @@
+{
+  "characters": [
+    {
+      "id": "5_2",
+      "name": "장영실",
+      "era": "joseon-early",
+      "era_code": 5,
+      "name_code": 2,
+      "image_chat": "images\\5_2\\chat.png",
+      "image_lending": "images\\5_2\\lending.png",
+      "objectives": [
+        {
+          "keyword": "해시계",
+          "objective": "",
+          "question": "해시계에 대해 알려주세요"
+        },
+        {
+          "keyword": "측우기",
+          "objective": "",
+          "question": "측우기에 대해 알려주세요"
+        }
+      ],
+      "data_pdfs": [
+        "pdfs\\5_2\\장영실 역사 보고서 작성 요청.pdf"
+      ],
+      "character_names": [
+        "장영실"
+      ],
+      "embedded": true,
+      "chroma_path": "chromadb\\5_2",
+      "created_at": "2026-03-10T09:25:47.012Z",
+      "updated_at": "2026-03-11T02:17:57.784Z"
+    },
+    {
+      "id": "4_6",
+      "name": "단종",
+      "era": "joseon-early",
+      "era_code": 4,
+      "name_code": 6,
+      "image_chat": "images\\4_6\\chat.png",
+      "image_lending": "images\\4_6\\lending.png",
+      "objectives": [],
+      "data_pdfs": [
+        "pdfs\\4_6\\단종 보고서 작성 계획 수립.pdf"
+      ],
+      "character_names": [
+        "단종"
+      ],
+      "embedded": true,
+      "chroma_path": "chromadb\\4_6",
+      "created_at": "2026-03-10T09:49:49.174Z",
+      "updated_at": "2026-03-10T09:50:47.426Z"
+    },
+    {
+      "id": "5_4",
+      "name": "세종대왕",
+      "era": "joseon-early",
+      "era_code": 5,
+      "name_code": 4,
+      "image_chat": "images\\5_4\\chat.png",
+      "image_lending": "images\\5_4\\lending.png",
+      "objectives": [
+        {
+          "keyword": "훈민정음",
+          "objective": "",
+          "question": "훈민정음에 대해서 알려주세요 "
+        },
+        {
+          "keyword": "음악",
+          "objective": "",
+          "question": "세종대왕님의 음악적 성과를 알려주세요"
+        }
+      ],
+      "data_pdfs": [
+        "pdfs\\5_4\\세종대왕 보고서 작성 개요.pdf"
+      ],
+      "character_names": [
+        "세종대왕",
+        "세종",
+        "세종대원군",
+        "세종대왕님"
+      ],
+      "embedded": true,
+      "chroma_path": "chromadb\\5_4",
+      "created_at": "2026-03-11T03:48:53.161Z",
+      "updated_at": "2026-03-11T16:52:40.022Z"
+    },
+    {
+      "id": "3_1",
+      "name": "테스트장영실",
+      "era": "goryeo",
+      "era_code": 3,
+      "name_code": 1,
+      "image_chat": "images\\3_1\\chat.png",
+      "image_lending": "images\\3_1\\lending.png",
+      "objectives": [],
+      "data_pdfs": [
+        "pdfs\\3_1\\장영실 역사 보고서 작성 요청.pdf"
+      ],
+      "character_names": [
+        "장영실"
+      ],
+      "embedded": true,
+      "chroma_path": "chromadb\\3_1",
+      "created_at": "2026-03-11T13:52:09.382Z",
+      "updated_at": "2026-03-11T18:27:57.427Z"
+    }
+  ],
+  "era_counters": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 6,
+    "5": 4,
+    "6": 1
+  }
+}

@@ -1,0 +1,23 @@
+# requirements.txt - 최소 필수 패키지만
+
+# LangChain 핵심 (langchain-core 1.x 유지 — 0.3.x로 내려가면 다른 패키지와 충돌)
+langchain-core>=1.2.13,<2.0.0
+langchain>=1.0.0
+langchain-chroma>=1.0.0
+langchain-community>=0.4.0
+langchain-ollama>=1.0.0
+# PDF → 마크다운 (pymupdf4llm 사용, langchain 패키지 없이)
+pymupdf4llm>=0.0.17
+
+# 벡터 DB
+chromadb>=1.1.0
+
+# 환경 변수
+python-dotenv>=1.1.0
+
+# FastAPI 서버
+fastapi>=0.115.0
+uvicorn>=0.32.0
+
+# 개발 도구 (배포용)
+pyinstaller>=6.16.0

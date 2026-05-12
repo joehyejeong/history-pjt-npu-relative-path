@@ -1,0 +1,15 @@
+import sys
+sys.path.insert(0, '.')
+from functions.chat_1_load_vector_db import chat_1_load_vector_db
+
+vs, retriever, em = chat_1_load_vector_db(
+    character_id='4_7',
+    chroma_base_dir='chromadb',
+    chroma_persist_directory=r'C:\Users\csgmo\Desktop\AI역사인물채팅\history_pjt_0420\history-explorers-npu-fastapi\history-pjt\data\chromadb\4_7',
+    collection_name='4_7',
+)
+print(f'총 청크 수: {vs._collection.count()}')
+results = vs.similarity_search_with_relevance_scores('한글창제', k=3)
+for doc, score in results:
+    print(f'\n점수: {score:.3f}')
+    print(doc.page_content[:200])

@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Noto Sans KR', sans-serif;
+    }
+}
+
+:root {
+    --font-sans: 'Noto Sans KR', sans-serif;
+
+    --bg-yellow: #F8D776;
+    --bg-dark-yellow: #F4C96F;
+    --bg-chat-beige: #FCF9F0;
+    --point-orange: #F1A14B;
+    --title-beige: #FAECD8;
+    --point-light-yellow: #FDF3D4;
+    --question-beige: #FAEACE;
+
+    --button-blue: #55ACF8;
+    --button-pink: #EB6F9B;
+    --button-green: #5BBE8A;
+    --button-brown: #C87252;
+    --button-red: #EF8862;
+
+    --point-green: #177345;
+    --point-gray: #6C6C6C;
+    --point-red: #FF4E4E;
+
+    --scrollbar-color: rgba(200, 114, 82, 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-color);
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(200, 114, 82, 0.7);
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-color) transparent;
+}

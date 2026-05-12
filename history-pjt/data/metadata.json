@@ -1,0 +1,30 @@
+{
+  "characters": [
+    {
+      "id": "4_8",
+      "name": "세종대왕님",
+      "era": "joseon-early",
+      "era_code": 4,
+      "name_code": 8,
+      "image_chat": "C:\\Users\\csgmo\\Desktop\\AI역사인물채팅\\history_pjt_0420\\history-explorers-npu-fastapi\\history-pjt\\data\\images\\4_8\\chat.png",
+      "image_lending": "C:\\Users\\csgmo\\Desktop\\AI역사인물채팅\\history_pjt_0420\\history-explorers-npu-fastapi\\history-pjt\\data\\images\\4_8\\lending.png",
+      "objectives": [],
+      "data_pdfs": [
+        "C:\\Users\\csgmo\\Desktop\\AI역사인물채팅\\history_pjt_0420\\history-explorers-npu-fastapi\\history-pjt\\data\\pdfs\\4_8\\세종대왕 보고서 작성 개요.pdf"
+      ],
+      "character_names": [],
+      "embedded": true,
+      "chroma_path": "C:\\Users\\csgmo\\Desktop\\AI역사인물채팅\\history_pjt_0420\\history-explorers-npu-fastapi\\history-pjt\\data\\chromadb\\4_8",
+      "created_at": "2026-04-20T18:46:56.474Z",
+      "updated_at": "2026-04-20T19:51:58.288Z"
+    }
+  ],
+  "era_counters": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 8,
+    "5": 4,
+    "6": 1
+  }
+}
